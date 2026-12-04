@@ -73,8 +73,15 @@ const FAQS = [
   },
   {
     question: "Is there a staking tutorial?",
-    answer:
-      "Yes. Please refer to the following tutorial: \nhttps://blog.zilliqa.com/how-to-stake-on-zilliqa-evm/",
+    answer: {
+      pre: "Staking takes four steps on this page:",
+      bullets: [
+        "Click Connect wallet and choose your wallet",
+        "Choose liquid or non-liquid staking",
+        "Select a validator, enter the amount of ZIL and click Stake",
+        "Confirm the transaction in your wallet",
+      ],
+    },
   },
   {
     question: "Can we change delegators without unstaking first?",
