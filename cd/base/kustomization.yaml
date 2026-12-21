@@ -5,5 +5,4 @@ resources:
   - deployment.yaml
   - healthcheckpolicy.yaml
   - namespace.yaml
-  - secrets.yaml
   - svc.yaml
